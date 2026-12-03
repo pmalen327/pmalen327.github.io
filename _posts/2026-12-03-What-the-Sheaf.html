@@ -28,5 +28,20 @@ description: "A soft introduction to algebraic geometry's most fundamental objec
     where $\mathscr{B}$ is a category. So for an open $U\subseteq X$, $\mathscr{F}(U)$
     assigns an object of $\mathscr{B}$. In most cases in algebraic geometry, $\mathscr{B}$
     is the category of rings or $A$-modules. So sheaves eat open sets, and spit out
-    (usually) rings or $A$-modules.
+    (usually) rings or $A$-modules. More concretely, to each open set in $X$, a sheaf
+    assigns a ring. In our case, keep the ring of real-valued smooth functions $C^\infty(\mathbb{R})$
+    in mind as your working example. 
+</p>
+
+<p>
+    Ok, I kind of lied. Before we can go much further, we need to mention the notion
+    of a <b>germ</b>. A germ is just the data of a function on some open neighborhood
+    about a point. So at some point $p \in U$, a germ of $p$ captures some local 
+    behavior of a function. So a germ is usually written as a pair $(f,U)$. Furthermore,
+    two germs $(f,U)$ and $(g,V)$ are equivalent if they agree on some smaller set
+    $W$. If we collect all the germs about a point, that is, all the possible local
+    behavior of functions about that point, we get the <b>stalk</b> at $p$, usually
+    denoted $\mathscr{F}_p$. For those familiar with vector bundles, the stalk is
+    similar to a collection of sections of a vector bundle (as it turns out, vector
+    bundles are special cases of sheaves).  
 </p>
